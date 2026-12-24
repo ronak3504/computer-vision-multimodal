@@ -1,0 +1,12 @@
+# Direct dependencies only; pip installs the rest. Tested with Python 3.12 on Windows.
+comtypes==1.4.16
+mediapipe==0.10.21
+numpy==1.26.4
+pillow==12.3.0
+pycaw==20251023
+ultralytics==8.4.95
+
+# MediaPipe requires opencv-contrib-python and Ultralytics requires opencv-python.
+# Both install the same cv2 folder, so keep these two versions identical.
+opencv-contrib-python==4.11.0.86
+opencv-python==4.11.0.86
